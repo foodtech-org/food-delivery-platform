@@ -1,0 +1,7 @@
+[submodule "payment-service"]
+  path = payment-service
+  url = https://github.com/foodtech-org/payment-service.git
+
+[submodule "notification-service"]
+  path = notification-service
+  url = https://github.com/foodtech-org/notification-service.git
